@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/amnakp/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/amnakp/leetcode/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/amnakp/leetcode/tree/main/0088-merge-sorted-array/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/amnakp/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/amnakp/leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0049-group-anagrams](https://github.com/amnakp/leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/amnakp/leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/amnakp/leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
