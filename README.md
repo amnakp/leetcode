@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/amnakp/leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/amnakp/leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/amnakp/leetcode/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/amnakp/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/amnakp/leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0263-ugly-number](https://github.com/amnakp/leetcode/tree/master/0263-ugly-number) |
 ## Linked List
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/amnakp/leetcode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/amnakp/leetcode/tree/main/0069-sqrtx/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/amnakp/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -107,4 +109,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/amnakp/leetcode/tree/main/0070-climbing-stairs/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/amnakp/leetcode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
